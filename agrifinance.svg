@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="362" viewBox="0 0 796 362" role="img" aria-labelledby="title desc">
+<title id="title">AgriFinance</title><desc id="desc">A lending prototype where farmers apply for loans and lenders review requests. Node.js, React, Solidity.</desc>
+<defs><linearGradient id="base" x2="1" y2=".4"><stop stop-color="#0a1124"/><stop offset="1" stop-color="#101e38"/></linearGradient><radialGradient id="light"><stop stop-color="#07524d"/><stop offset="1" stop-color="#07524d" stop-opacity="0"/></radialGradient><clipPath id="mask"><rect width="796" height="362" rx="29"/></clipPath><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#72edca" opacity=".25"/></pattern></defs>
+<g clip-path="url(#mask)" font-family="Arial,Helvetica,sans-serif">
+<rect width="796" height="362" fill="url(#base)"/><ellipse cx="673" cy="75" rx="330" ry="310" fill="url(#light)"/>
+<path d="M517 0H796V362H703Z" fill="url(#dots)"/>
+<g transform="translate(664 106)" fill="none" stroke="#72edca" stroke-width="3.8" color="#72edca" stroke-linejoin="round" stroke-linecap="round"><circle cy="-9" r="59" stroke-dasharray="2 10"/><path d="M-2 32V-22M-2 12Q-48 12 -48 -32Q-2 -32 -2 12ZM-2 -4Q-2 -46 43 -46Q43 -4 -2 -4ZM-39 31Q0 22 39 31M-54 45Q0 33 54 45M-62 59Q0 46 62 59"/><path d="M-2 12L-29 -15M-2 -4L24 -29"/></g>
+<text x="44" y="59" font-family="monospace" xml:space="preserve" letter-spacing="2" font-size="23" fill="#72edca">03   /   FINTECH</text>
+<text x="41" y="133" font-size="60" letter-spacing="-2.1" font-weight="700" fill="#f5f8ff">AgriFinance</text>
+<text x="44" y="201" font-size="32" fill="#d3deef">A lending prototype where farmers apply<tspan x="44" dy="42">for loans and lenders review requests.</tspan></text>
+<g transform="translate(44.0 278)"><rect width="144.2" height="48" rx="12" fill="#72edca" fill-opacity=".09" stroke="#72edca" stroke-opacity=".27" stroke-width="1.5"/><text x="72.1" y="33" font-family="monospace" text-anchor="middle" font-size="25" fill="#72edca">Node.js</text></g>
+<g transform="translate(202.2 278)"><rect width="113" height="48" rx="12" fill="#72edca" fill-opacity=".09" stroke="#72edca" stroke-opacity=".27" stroke-width="1.5"/><text x="56.5" y="33" font-family="monospace" text-anchor="middle" font-size="25" fill="#72edca">React</text></g>
+<g transform="translate(329.2 278)"><rect width="159.8" height="48" rx="12" fill="#72edca" fill-opacity=".09" stroke="#72edca" stroke-opacity=".27" stroke-width="1.5"/><text x="79.9" y="33" font-family="monospace" text-anchor="middle" font-size="25" fill="#72edca">Solidity</text></g>
+<path d="M713 317L747 283M719 283H747V311" fill="none" stroke="#72edca" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+</g></svg>
