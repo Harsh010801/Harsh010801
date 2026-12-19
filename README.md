@@ -2,11 +2,11 @@
   <img src="./horizon.svg" width="100%" alt="Harsh Yadav — Full-stack developer and UI/UX designer">
 </p>
 
-<h3 align="center"><samp>Hi, I'm Harsh. I design interfaces and build the APIs behind them.</samp></h3>
+<h3 align="center">I build developer tools with a designer’s eye.</h3>
 
 <p align="center">
-  I study computer science at <strong>SRM Institute of Science and Technology</strong>.<br>
-  I build tools that show people what AI agents are doing and when to step in.
+  I’m Harsh, a computer science student at <strong>SRMIST</strong>.<br>
+  In <a href="https://github.com/Harsh010801/AGENTGOVERN-Os">AgentGovern OS</a>, I’m exploring how to give people control over what AI agents can do.
 </p>
 
 <p align="center">
