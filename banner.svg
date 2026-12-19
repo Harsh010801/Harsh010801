@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="356" viewBox="0 0 1200 356" role="img" aria-labelledby="title">
+<title id="title">Harsh Yadav — Full-stack developer and UI/UX designer</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".24"><stop stop-color="#0c1222"/><stop offset="1" stop-color="#161e3d"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#575afd" stop-opacity=".35"/><stop offset="1" stop-color="#333779" stop-opacity="0"/></radialGradient>
+  <linearGradient id="face" x1="0" x2=".9" y2="1"><stop stop-color="#eefff3"/><stop offset=".5" stop-color="#93ffdc"/><stop offset="1" stop-color="#3be4cb"/></linearGradient>
+  <linearGradient id="mint"><stop stop-color="#38decb"/><stop offset=".48" stop-color="#167f86"/><stop offset=".50" stop-color="#66edd4"/><stop offset="1" stop-color="#17a7ab"/></linearGradient>
+  <linearGradient id="violet"><stop stop-color="#9573ff"/><stop offset=".49" stop-color="#5034bd"/><stop offset=".51" stop-color="#8462ff"/><stop offset="1" stop-color="#5434cf"/></linearGradient>
+  <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#b3a7ff"/><stop offset=".6" stop-color="#7660fc"/><stop offset="1" stop-color="#ab92ff"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="356" rx="26"/></clipPath>
+  <pattern id="grid" width="80" height="42" patternUnits="userSpaceOnUse"><path d="M0 0L80 42M0 42L80 0" stroke="#a4bcff" opacity=".19" stroke-width=".9"/><circle r="1.6" cx="40" cy="21" fill="#9baeff" opacity=".6"/></pattern>
+  <linearGradient id="fade"><stop offset=".46" stop-color="#fff" stop-opacity="0"/><stop offset=".75" stop-color="#fff"/></linearGradient>
+  <mask id="mesh"><rect width="1200" height="356" fill="url(#fade)"/></mask>
+  <path id="panel" d="M-144 -10L-20 -75Q0 -85 20 -75L144 -10Q163 0 144 10L20 75Q0 85 -20 75L-144 10Q-163 0 -144 -10Z"/>
+  <path id="side" d="M-153.5 0V12Q-153.5 17 -144 22L-20 87Q0 97 20 87L144 22Q153.5 17 153.5 12V0Z"/>
+  <path id="cross" d="M-7 0H7M0 -7V7" stroke-width="2" stroke-linecap="round"/>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="356" fill="url(#bg)"/>
+  <ellipse cx="927" cy="187" rx="345" ry="273" fill="url(#aura)"/>
+  <rect width="1200" height="356" fill="url(#grid)" mask="url(#mesh)"/>
+  <g transform="translate(920 0)">
+    <g opacity=".8" stroke="#a797ff"><use xlink:href="#cross" x="-200" y="63"/><use xlink:href="#cross" x="160" y="294"/></g>
+    <g stroke="#6effd2"><use xlink:href="#cross" x="200" y="105"/><use xlink:href="#cross" x="-200" y="273"/></g>
+    <g transform="translate(0 237)">
+      <use xlink:href="#side" fill="#181d45" stroke="#aa9cff" stroke-width="1.5"/>
+      <use xlink:href="#panel" fill="#282657" stroke="#beb2ff" stroke-width="2"/>
+      <g transform="matrix(1 .525 -1 .525 0 0)" stroke="#9e95fc" stroke-width="1.6" fill="none"><rect x="-62" y="-61" width="124" height="122" rx="7"/><path d="M-62 -37H62 M-30 -37V60M-17 2H48M-17 15H36M-17 28H25"/><circle cx="-49" cy="-49" r="2" fill="#cccaff"/><circle cx="-40" cy="-49" r="2" fill="#cccaff"/></g>
+    </g>
+    <g transform="translate(0 174)">
+      <use xlink:href="#side" fill="url(#violet)" stroke="#9d91ff"/>
+      <use xlink:href="#panel" fill="url(#glass)" stroke="#d1c8ff" stroke-width="2.5"/>
+      <use xlink:href="#panel" fill="#4231ac" opacity=".6" transform="translate(0 -8) scale(.88)"/>
+      <path d="M-128 1L0 68L128 1" fill="none" stroke="#f3ecff" stroke-width="1.6" stroke-dasharray="5 5"/>
+    </g>
+    <g transform="translate(0 110)">
+      <use xlink:href="#side" fill="url(#mint)" stroke="#6beddd"/>
+      <use xlink:href="#panel" fill="url(#face)" stroke="#ceffef" stroke-width="2.5"/>
+      <g transform="matrix(1 .525 -1 .525 0 0)" fill="none" stroke="#0a2a3d" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-30 -22L-53 0L-30 22M30 -22L53 0L30 22M10 -33L-10 33"/>
+      </g>
+    </g>
+    <path d="M-154 122V234 M154 122V234 M0 202V318" fill="none" stroke="#dbdfff" opacity=".7" stroke-width="1.6" stroke-dasharray="3 6"/>
+  </g>
+  <g transform="translate(65 0)" font-family="Arial, Helvetica, sans-serif">
+    <path d="M2 75L13 85L2 95M19 96H33" fill="none" stroke="#7ffbd2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="51" y="94" font-family="monospace" font-size="25" fill="#98afcf">~/Harsh010801</text>
+    <text x="-4" y="202" font-weight="700" font-size="96" letter-spacing="-4" textLength="535" lengthAdjust="spacingAndGlyphs" fill="#f4f8ff">Harsh Yadav<tspan fill="#7ffbd2">.</tspan></text>
+    <text y="269" font-size="32" fill="#c7d5ed">Full-stack developer<tspan fill="#7ffbd2" dx="14">/</tspan><tspan dx="14">UI/UX designer</tspan></text>
+  </g>
+</g>
+</svg>
