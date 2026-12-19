@@ -5,7 +5,7 @@
 <h3 align="center">I build developer tools with a designer’s eye.</h3>
 
 <p align="center">
-  I’m Harsh, a computer science student at <strong>SRMIST</strong>.<br>
+  I’m Harsh, a computer science student.<br>
   In <a href="https://github.com/Harsh010801/AGENTGOVERN-Os">AgentGovern OS</a>, I’m exploring how to give people control over what AI agents can do.
 </p>
 
